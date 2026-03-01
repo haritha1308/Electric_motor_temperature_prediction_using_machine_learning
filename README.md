@@ -104,7 +104,7 @@ python sensor_model_train.py
 1. Clone the repository
 
 ```bash
-git clone https://github.com/nehashinde8836/Electric-Motor-Temperature-Prediction-Using-Machine-Learning.git
+https://github.com/haritha1308/Electric_motor_temperature_prediction_using_machine_learning.git
 ```
 
 2. Install required libraries
